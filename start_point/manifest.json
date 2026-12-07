@@ -1,14 +1,14 @@
 {
-  "display_name": "Rust 1.100.0, proptest 1.12.0",
+  "display_name": "Rust 1.100.1, proptest 1.12.0",
   "language": [
     "Rust",
-    "1.100.0"
+    "1.100.1"
   ],
   "test_framework": [
     "proptest",
     "1.12.0"
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/rust_proptest:5f17c0e@sha256:9dc4d355d515124035daf064b59c11b188419174c9a9462a790c093b1c1a1d66",
+  "image_name": "ghcr.io/cyber-dojo-languages/rust_proptest:442f5d2@sha256:7a091772962ea7b0d3cc1f238908a7f704cd96ad7f9468df5e40a632e038509a",
   "visible_filenames": [
     "src/lib.rs",
     "src/answer.rs",
